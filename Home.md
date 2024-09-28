@@ -13,5 +13,11 @@ $\Psi^{PP}_{e,s}$ + $\Psi^{SI}$ + $\Psi^{BHP}$ + $\Psi^{Tidal}$
 
 (ii) $\Psi^{PN}_{e,s,BHP,\kappa+ \delta\kappa, \Lambda+\delta\Lambda}$
 
+### Tasks
+
+(i) Repeat Krishnende PRL 
+(ii)Then include kappa terms and then ecc terms
+(iii) Arun paper 3.5PN: Get Table I => +$\delta \kappa$ terms => (iii) +$e$ terms . Can do Mathematica VS GWBench
+
 
 
