@@ -1,6 +1,11 @@
 # Project: SIQM-Ecc wiki
 
-## Main rough overflow $\Psi$
+1) Do SIQM tests for waveforms in our group (FM analysis)
+2) Prepare SIQM-Ecc part for PE using Bayesian 
+
+## Main rough overflow 
+
+$\Psi^{PP}_{e,s}$
 
 
 
