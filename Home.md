@@ -8,6 +8,9 @@
 $\Psi^{PP}_{e,s}$ + $\Psi^{SI}$ + $\Psi^{BHP}$ + $\Psi^{Tidal}$
 
 (i) $\Psi^{PN}_{e,s,BHP,\kappa, \Lambda}$
+
+
+
 (ii) $\Psi^{PN}_{e,s,BHP,\kappa, \Lambda}$
 
 
