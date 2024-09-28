@@ -1,4 +1,4 @@
-# Project: SIQM-Ecc wiki
+# Project: SIQM-Ecc 
 
 1) Do SIQM tests for waveforms in our group (FM analysis)
 2) Prepare SIQM-Ecc part for PE using Bayesian 
