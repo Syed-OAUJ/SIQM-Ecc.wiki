@@ -5,7 +5,9 @@
 
 ## Main rough overflow 
 
-$\Psi^{PP}_{e,s}$
+$\Psi^{PP}_{e,s}$ + $\Psi^{SI}$ + $\Psi^{BHP}$ + $\Psi^{Tidal}$
+
+$\Psi^{PN}_{e,s,BHP,$\kappa$, $\Lambda$}$ -> 
 
 
 
