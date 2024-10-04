@@ -3,7 +3,7 @@
 1) Do SIQM tests for waveforms in our group (FM analysis)
 2) Prepare SIQM-Ecc part for PE using Bayesian 
 
-## Main rough overflow 
+## Rough overflow 
 
 $\Psi^{PP}_{e,s}$ + $\Psi^{SI}$ + $\Psi^{BHP}$ + $\Psi^{Tidal}$
 
